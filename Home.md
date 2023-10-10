@@ -1,6 +1,6 @@
-# RSS Reader using Spring Boot 2.x and jOOQ
+# Microservice RSS Reader using Spring Boot 2.x and jOOQ
 
-This repo is an exercise in creating a non-trivial GraalVM image. It is intended as a model implementation of a microservice with very short startup times.
+This repo is an exercise in creating a non-trivial microservice in a GraalVM image.
 
 ## Application Requirements
 
